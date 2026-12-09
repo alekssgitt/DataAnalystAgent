@@ -1,6 +1,4 @@
-langgraph
-langchain-core
-langchain-ollama
-pandas
+pydantic-ai-slim[openai,spec]
 matplotlib
 flet
+certifi
