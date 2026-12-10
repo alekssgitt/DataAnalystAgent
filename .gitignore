@@ -3,5 +3,4 @@
 __pycache__/
 .idea/
 tool_log.jsonl
-logs/
 charts/
